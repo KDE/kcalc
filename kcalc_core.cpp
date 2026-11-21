@@ -370,7 +370,7 @@ int CalcEngine::insertPercentageTokenInStack()
     qCDebug(KCALC_LOG) << "Inserting Percentage Token in stack";
     // printStacks_();
 
-    if (m_tokenStack.size() < 2) {
+    if (m_tokenStack.size() < 3) {
         return 0;
     } else if (m_tokenStack.last().isKNumber() && m_tokenStack.at(m_tokenStack.size() - 3).isKNumber()
                && m_tokenStack.at(m_tokenStack.size() - 2).isBinaryFunction()) {

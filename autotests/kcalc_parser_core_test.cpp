@@ -80,6 +80,8 @@ void KCalcParserCoreTest::testParserCore_data()
     QTest::newRow("percentage test 16") << QS("10+100%+10") << 10 << QS("30");
     QTest::newRow("percentage test 17") << QS("10+100%-10") << 10 << QS("10");
     QTest::newRow("percentage test 18") << QS("11+10+100%-10") << 10 << QS("32");
+    QTest::newRow("percentage test 19") << QS("(50%)") << 10 << QS("1/2");
+    QTest::newRow("percentage test 20") << QS("(7%") << 10 << QS("7/100");
 
     QTest::newRow("inverse test 1") << QS("10⁻¹") << 10 << QS("1/10");
     QTest::newRow("inverse test 2") << QS("10⁻¹⁻¹") << 10 << QS("10");
