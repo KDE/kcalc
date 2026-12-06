@@ -2,84 +2,79 @@
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcalc\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-25 00:54+0000\n"
-"PO-Revision-Date: 2006-03-06 00:42+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Nurali Abdurahmonov"
+msgstr "Nurali Abdurahmonov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "mavnur@gmail.com"
+msgstr "mavnur@gmail.com, idiyevmh@gmail.com"
 
-#, fuzzy, kde-format
-#| msgid "C1"
+#, kde-format
 msgctxt "Name of the user programmable constant"
 msgid "C1"
-msgstr "K1"
+msgstr "C1"
 
-#, fuzzy, kde-format
-#| msgid "C2"
+#, kde-format
 msgctxt "Name of the user programmable constant"
 msgid "C2"
-msgstr "K2"
+msgstr "C2"
 
-#, fuzzy, kde-format
-#| msgid "C3"
+#, kde-format
 msgctxt "Name of the user programmable constant"
 msgid "C3"
-msgstr "K3"
+msgstr "C3"
 
-#, fuzzy, kde-format
-#| msgid "C4"
+#, kde-format
 msgctxt "Name of the user programmable constant"
 msgid "C4"
-msgstr "K4"
+msgstr "C4"
 
-#, fuzzy, kde-format
-#| msgid "C5"
+#, kde-format
 msgctxt "Name of the user programmable constant"
 msgid "C5"
-msgstr "K5"
+msgstr "C5"
 
-#, fuzzy, kde-format
-#| msgid "C6"
+#, kde-format
 msgctxt "Name of the user programmable constant"
 msgid "C6"
-msgstr "K6"
+msgstr "C6"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_FollowSystemTheme)
 #: colors.ui:17
 #, kde-format
 msgid "Follow system color scheme"
-msgstr ""
+msgstr "Tizim ranglar sxemasidan foydalaniş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, displayColorsBox)
 #: colors.ui:30
 #, kde-format
 msgid "Display Colors"
-msgstr "Koʻrsatish ranglari"
+msgstr "Displey ranglari"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: colors.ui:38
 #, kde-format
 msgid "&Foreground:"
-msgstr "&Oldin fon:"
+msgstr "&Matn rangi:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: colors.ui:65
@@ -95,17 +90,15 @@ msgstr "Tugmalar rangi"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel6)
 #: colors.ui:121
-#, fuzzy, kde-format
-#| msgid "&Background:"
+#, kde-format
 msgid "Background"
-msgstr "Orqa &fon:"
+msgstr "Orqa fon"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: colors.ui:131
-#, fuzzy, kde-format
-#| msgid "&Foreground:"
+#, kde-format
 msgid "Foreground"
-msgstr "&Oldin fon:"
+msgstr "Matn rangi"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel5)
 #: colors.ui:141
@@ -117,13 +110,13 @@ msgstr "&Funksiyalar:"
 #: colors.ui:168
 #, kde-format
 msgid "St&atistic functions:"
-msgstr ""
+msgstr "&Statistik funksiyalar:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel9)
 #: colors.ui:195
 #, kde-format
 msgid "He&xadecimals:"
-msgstr ""
+msgstr "&Ön oltilik:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel11)
 #: colors.ui:222
@@ -145,10 +138,9 @@ msgstr "&Amallar:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel13)
 #: colors.ui:303
-#, fuzzy, kde-format
-#| msgid "&Constants"
+#, kde-format
 msgid "&Constants:"
-msgstr "&Doimiylar"
+msgstr "&Doimiylar:"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, Constants)
 #: constants.ui:13 kcalc.cpp:1753
@@ -166,46 +158,43 @@ msgstr "Doimiylar"
 #: constants.ui:117 constants.ui:138
 #, kde-format
 msgid "Predefined"
-msgstr ""
+msgstr "Oldindan belgilangan"
 
 #. i18n: ectx: property (text), widget (QLabel, buttonlabel)
 #: fonts.ui:21
-#, fuzzy, kde-format
-#| msgid "Button Colors"
+#, kde-format
 msgid "&Button font:"
-msgstr "Tugmalar rangi"
+msgstr "&Tugmalar şrifti:"
 
 #. i18n: ectx: property (toolTip), widget (KFontRequester, kcfg_ButtonFont)
 #: fonts.ui:34
 #, kde-format
 msgid "The font to use for the buttons"
-msgstr ""
+msgstr "Tugmalardagi yozuvlar uçun işlatiladigan şrift"
 
 #. i18n: ectx: property (text), widget (QLabel, displaylabel)
 #: fonts.ui:41
-#, fuzzy, kde-format
-#| msgid "Select Display Font"
+#, kde-format
 msgid "&Display font:"
-msgstr "Koʻrsatish shriftini tanlash"
+msgstr "&Displey şrifti:"
 
 #. i18n: ectx: property (toolTip), widget (KFontRequester, kcfg_DisplayFont)
 #: fonts.ui:54
 #, kde-format
 msgid "The font to use in the display"
-msgstr ""
+msgstr "Displeydagi raqamlar uçun işlatiladigan şrift"
 
 #. i18n: ectx: property (text), widget (QLabel, historylabel)
 #: fonts.ui:61
-#, fuzzy, kde-format
-#| msgid "Select Display Font"
+#, kde-format
 msgid "&History font:"
-msgstr "Koʻrsatish shriftini tanlash"
+msgstr "&Tarix şrifti:"
 
 #. i18n: ectx: property (toolTip), widget (KFontRequester, kcfg_HistoryFont)
 #: fonts.ui:74
 #, kde-format
 msgid "The font to use in the history"
-msgstr ""
+msgstr "Tarix oynasida işlatiladigan şrift"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, General)
 #: general.ui:14 kcalc.cpp:1713
@@ -223,13 +212,13 @@ msgstr "Aniqlik"
 #: general.ui:28
 #, kde-format
 msgid "&Maximum number of digits:"
-msgstr ""
+msgstr "&Maksimal raqamlar soni:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_Precision)
 #: general.ui:41
 #, kde-format
 msgid "Maximum number of digits displayed"
-msgstr ""
+msgstr "Körsatiladigan maksimal raqamlar soni"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, kcfg_Precision)
 #: general.ui:44
@@ -239,60 +228,64 @@ msgid ""
 "display. This setting gives the maximum number of digits displayed, before "
 "KCalc starts using scientific notation, i.e. notation of the type 2.34e12."
 msgstr ""
+"KCalc displeyga siğadiganidan ança köp raqamlar bilan hisob-kitob qila "
+"oladi. Uşbu parametr KCalc ilmiy (eksponensial) yozuvga, yaʼni 2.34e12 kabi "
+"yozuv turiga ötişidan oldin displeyda körsatiladigan maksimal raqamlar "
+"sonini belgilaydi."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Fixed)
 #: general.ui:51
 #, kde-format
 msgid "Whether to use fixed decimal places"
-msgstr ""
+msgstr "Kasr qismida qatʼiy belgilangan xonalar sonidan foydalaniş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_Fixed)
 #: general.ui:54
 #, kde-format
 msgid "Set &decimal precision"
-msgstr ""
+msgstr "&Önlik kasr aniqligini belgilaş"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_FixedPrecision)
 #: general.ui:64
 #, kde-format
 msgid "Number of fixed decimal digits"
-msgstr ""
+msgstr "Kasr qismidagi qatʼiy belgilangan raqamlar soni"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: general.ui:89
 #, kde-format
 msgid "Grouping"
-msgstr ""
+msgstr "Guruhlaş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_GroupDigits)
 #: general.ui:97
 #, kde-format
 msgid "Whether to group digits"
-msgstr ""
+msgstr "Raqamlarni guruhlaşni belgilaydi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_GroupDigits)
 #: general.ui:100
 #, kde-format
 msgid "Group digits"
-msgstr ""
+msgstr "Raqamlarni guruhlaş"
 
 #. i18n: ectx: property (text), widget (QLabel, grouping_binary_lb)
 #: general.ui:115
 #, kde-format
 msgid "Binary"
-msgstr ""
+msgstr "Ikkilik"
 
 #. i18n: ectx: property (text), widget (QLabel, grouping_octal_lb)
 #: general.ui:122
 #, kde-format
 msgid "Octal"
-msgstr ""
+msgstr "Sakkizlik"
 
 #. i18n: ectx: property (text), widget (QLabel, grouping_hexadecimal_lb)
 #: general.ui:129
 #, kde-format
 msgid "Hexadecimal"
-msgstr ""
+msgstr "Ön oltilik"
 
 #. i18n: ectx: property (title), widget (QGroupBox, miscGroupBox)
 #: general.ui:152
@@ -302,35 +295,33 @@ msgstr "Har xil"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Beep)
 #: general.ui:160
-#, fuzzy, kde-format
-#| msgid "&Beep on error"
+#, kde-format
 msgid "Whether to beep on error"
-msgstr "Xatoda tovush &berish"
+msgstr "Xatolikda tovuşli signal çalişni belgilaydi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_Beep)
 #: general.ui:163
 #, kde-format
 msgid "&Beep on error"
-msgstr "Xatoda tovush &berish"
+msgstr "Xatoda tovuş &beriş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_CaptionResult)
 #: general.ui:173
-#, fuzzy, kde-format
-#| msgid "Show &result in window title"
+#, kde-format
 msgid "Whether to show the result in the window title"
-msgstr "&Natijani oyna sarlavhasida koʻrsatish"
+msgstr "Natijani oyna sarlavhasida körsatişni belgilaydi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_CaptionResult)
 #: general.ui:176
 #, kde-format
 msgid "Show &result in window title"
-msgstr "&Natijani oyna sarlavhasida koʻrsatish"
+msgstr "&Natijani oyna sarlavhasida körsatiş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_TwosComplement)
 #: general.ui:183
 #, kde-format
 msgid "Whether to use Two's Complement for non-decimal numbers"
-msgstr ""
+msgstr "Önlik bölmagan sonlar uçun ikkilik töldiruvçi koddan foydalaniş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_TwosComplement)
 #: general.ui:186
@@ -340,84 +331,83 @@ msgid ""
 "numbers. This is a common notation to represent negative numbers for non-"
 "decimal numbers in computers."
 msgstr ""
+"Ikkilik, sakkizlik va ön oltilik sanoq tizimlaridagi sonlar uçun ikkilik "
+"töldiruvçi kod (Two's Complement) yozuvidan foydalanişni tanlang. Bu "
+"kompyuterlarda önlik bölmagan manfiy sonlarni ifodalaşning keng tarqalgan "
+"usulidir."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TwosComplement)
 #: general.ui:189
 #, kde-format
 msgid "Two's complement"
-msgstr ""
+msgstr "Ikkilik töldiruvçi kod"
 
 #: kcalc.cpp:85
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Hexadecimal numeral system"
 msgid "Hex"
-msgstr "1&6"
+msgstr "Hex"
 
 #: kcalc.cpp:86
-#, fuzzy, kde-format
-#| msgid "&Dec"
+#, kde-format
 msgctxt "Decimal numeral system"
 msgid "Dec"
-msgstr "&10"
+msgstr "Dec"
 
 #: kcalc.cpp:87
-#, fuzzy, kde-format
-#| msgid "&Oct"
+#, kde-format
 msgctxt "Octal numeral system"
 msgid "Oct"
-msgstr "&8"
+msgstr "Oct"
 
 #: kcalc.cpp:88
-#, fuzzy, kde-format
-#| msgid "&Bin"
+#, kde-format
 msgctxt "Binary numeral system"
 msgid "Bin"
-msgstr "&2"
+msgstr "Bin"
 
 #: kcalc.cpp:184
 #, kde-format
 msgid "Simple Mode"
-msgstr ""
+msgstr "Oddiy rejim"
 
 #: kcalc.cpp:189
 #, kde-format
 msgid "Science Mode"
-msgstr ""
+msgstr "Ilmiy rejim"
 
 #: kcalc.cpp:194
-#, fuzzy, kde-format
-#| msgid "&Statistic Buttons"
+#, kde-format
 msgid "Statistic Mode"
-msgstr "Statistika tu&gmalari"
+msgstr "Statistika rejimi"
 
 #. i18n: ectx: label, entry (CalculatorMode), group (General)
 #: kcalc.cpp:199 kcalc.kcfg:162
 #, kde-format
 msgid "Numeral System Mode"
-msgstr ""
+msgstr "Sanoq tizimlari rejimi"
 
 #: kcalc.cpp:204
 #, kde-format
 msgid "Show &History"
-msgstr ""
+msgstr "&Tarixni körsatiş"
 
 #: kcalc.cpp:210
-#, fuzzy, kde-format
-#| msgid "&Constants Buttons"
+#, kde-format
 msgid "Constants &Buttons"
-msgstr "Do&imiylar tugmalari"
+msgstr "&Doimiylar tugmalari"
 
 #: kcalc.cpp:215
 #, kde-format
 msgid "Show B&it Edit"
-msgstr ""
+msgstr "&Bitlarni tahrirlaşni körsatiş"
 
 #: kcalc.cpp:220
 #, kde-format
 msgctxt ""
 "Show calculation result on the output display always in scientific notation"
 msgid "Force scientific notation"
-msgstr ""
+msgstr "Majburiy ilmiy (eksponensial) yozuv"
 
 #: kcalc.cpp:235
 #, kde-format
@@ -428,47 +418,46 @@ msgstr "&Doimiylar"
 #, kde-format
 msgctxt "Add display to memory"
 msgid "M+"
-msgstr ""
+msgstr "M+"
 
 #: kcalc.cpp:333
 #, kde-format
 msgid "Add display to memory"
-msgstr "Xotiraga yozish"
+msgstr "Displeydagi qiymatni xotiraga qöşiş"
 
 #: kcalc.cpp:334
 #, kde-format
 msgctxt "Subtract from memory"
 msgid "M−"
-msgstr ""
+msgstr "M−"
 
 #: kcalc.cpp:334
 #, kde-format
 msgid "Subtract from memory"
-msgstr "Xotiradan ayirish"
+msgstr "Xotiradan ayiriş"
 
 #: kcalc.cpp:357
 #, kde-format
 msgctxt "Square root"
 msgid "&radic;x"
-msgstr ""
+msgstr "&radic;x"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbSqrt)
 #: kcalc.cpp:357 kcalc.ui:1107
 #, kde-format
 msgid "Square root"
-msgstr "Ildiz osti"
+msgstr "Kvadrat ildiz"
 
 #: kcalc.cpp:358
 #, kde-format
 msgid "Cube root"
-msgstr ""
+msgstr "Kub ildiz"
 
 #: kcalc.cpp:457
-#, fuzzy, kde-format
-#| msgid "Arc sine"
+#, kde-format
 msgctxt "Sine"
 msgid "sin"
-msgstr "Arksinus"
+msgstr "sin"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbSin)
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbSin)
@@ -481,7 +470,7 @@ msgstr "Sinus"
 #, kde-format
 msgctxt "Arc sine"
 msgid "asin"
-msgstr ""
+msgstr "asin"
 
 #: kcalc.cpp:458
 #, kde-format
@@ -489,35 +478,32 @@ msgid "Arc sine"
 msgstr "Arksinus"
 
 #: kcalc.cpp:459
-#, fuzzy, kde-format
-#| msgid "Arc sine"
+#, kde-format
 msgctxt "Hyperbolic sine"
 msgid "sinh"
-msgstr "Arksinus"
+msgstr "sinh"
 
 #: kcalc.cpp:459
 #, kde-format
 msgid "Hyperbolic sine"
-msgstr "Goperbola sinusi"
+msgstr "Giperbolik sinus"
 
 #: kcalc.cpp:460
-#, fuzzy, kde-format
-#| msgid "Arc sine"
+#, kde-format
 msgctxt "Inverse hyperbolic sine"
 msgid "asinh"
-msgstr "Arksinus"
+msgstr "asinh"
 
 #: kcalc.cpp:460
 #, kde-format
 msgid "Inverse hyperbolic sine"
-msgstr ""
+msgstr "Teskari giperbolik sinus"
 
 #: kcalc.cpp:465
-#, fuzzy, kde-format
-#| msgid "Cosine"
+#, kde-format
 msgctxt "Cosine"
 msgid "cos"
-msgstr "Kosinus"
+msgstr "cos"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbCos)
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbCos)
@@ -530,7 +516,7 @@ msgstr "Kosinus"
 #, kde-format
 msgctxt "Arc cosine"
 msgid "acos"
-msgstr ""
+msgstr "acos"
 
 #: kcalc.cpp:466
 #, kde-format
@@ -541,30 +527,29 @@ msgstr "Arkkosinus"
 #, kde-format
 msgctxt "Hyperbolic cosine"
 msgid "cosh"
-msgstr ""
+msgstr "cosh"
 
 #: kcalc.cpp:467
 #, kde-format
 msgid "Hyperbolic cosine"
-msgstr "Giperbola kosinusi"
+msgstr "Giperbolik kosinus"
 
 #: kcalc.cpp:468
 #, kde-format
 msgctxt "Inverse hyperbolic cosine"
 msgid "acosh"
-msgstr ""
+msgstr "acosh"
 
 #: kcalc.cpp:468
 #, kde-format
 msgid "Inverse hyperbolic cosine"
-msgstr ""
+msgstr "Teskari giperbolik kosinus"
 
 #: kcalc.cpp:473
-#, fuzzy, kde-format
-#| msgid "Tangent"
+#, kde-format
 msgctxt "Tangent"
 msgid "tan"
-msgstr "Tangens"
+msgstr "tan"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbTan)
 #: kcalc.cpp:473 kcalc.ui:680
@@ -576,7 +561,7 @@ msgstr "Tangens"
 #, kde-format
 msgctxt "Arc tangent"
 msgid "atan"
-msgstr ""
+msgstr "atan"
 
 #: kcalc.cpp:474
 #, kde-format
@@ -587,52 +572,52 @@ msgstr "Arktangens"
 #, kde-format
 msgctxt "Hyperbolic tangent"
 msgid "tanh"
-msgstr ""
+msgstr "tanh"
 
 #: kcalc.cpp:475
 #, kde-format
 msgid "Hyperbolic tangent"
-msgstr "Giperbola tangensi"
+msgstr "Giperbolik tangens"
 
 #: kcalc.cpp:476
 #, kde-format
 msgctxt "Inverse hyperbolic tangent"
 msgid "atanh"
-msgstr ""
+msgstr "atanh"
 
 #: kcalc.cpp:476
 #, kde-format
 msgid "Inverse hyperbolic tangent"
-msgstr ""
+msgstr "Teskari giperbolik tangens"
 
 #: kcalc.cpp:481
 #, kde-format
 msgctxt "Logarithm to base 10"
 msgid "log"
-msgstr ""
+msgstr "log"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbLog)
 #: kcalc.cpp:481 kcalc.ui:661
 #, kde-format
 msgid "Logarithm to base 10"
-msgstr "10-lik logarifm"
+msgstr "10 asosli logarifm"
 
 #: kcalc.cpp:482
 #, kde-format
 msgctxt "10 to the power of x"
 msgid "10<sup>x</sup>"
-msgstr ""
+msgstr "10<sup>x</sup>"
 
 #: kcalc.cpp:482
 #, kde-format
 msgid "10 to the power of x"
-msgstr ""
+msgstr "10 ning x-darajasi"
 
 #: kcalc.cpp:486
 #, kde-format
 msgctxt "Natural log"
 msgid "ln"
-msgstr ""
+msgstr "ln"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbLn)
 #: kcalc.cpp:486 kcalc.ui:989
@@ -644,41 +629,40 @@ msgstr "Natural logarifm"
 #, kde-format
 msgctxt "Exponential function"
 msgid "e<sup>x</sup>"
-msgstr ""
+msgstr "e<sup>x</sup>"
 
 #: kcalc.cpp:487
 #, kde-format
 msgid "Exponential function"
-msgstr "Eksponensial funksiyasi"
+msgstr "Eksponensial funksiya"
 
 #: kcalc.cpp:491
-#, fuzzy, kde-format
-#| msgid "Pi"
+#, kde-format
 msgctxt "Imaginary unit"
 msgid "i"
-msgstr "Pi"
+msgstr "i"
 
 #: kcalc.cpp:491
 #, kde-format
 msgid "Imaginary unit"
-msgstr ""
+msgstr "Mavhum birlik"
 
 #: kcalc.cpp:492
 #, kde-format
 msgctxt "Polar complex"
 msgid "∠"
-msgstr ""
+msgstr "∠"
 
 #: kcalc.cpp:492
 #, kde-format
 msgid "Polar complex"
-msgstr ""
+msgstr "Qutb şaklidagi kompleks son"
 
 #: kcalc.cpp:510
 #, kde-format
 msgctxt "Number of data entered"
 msgid "N"
-msgstr ""
+msgstr "N"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbNData)
 #: kcalc.cpp:510 kcalc.ui:645
@@ -689,93 +673,91 @@ msgstr "Kiritilgan maʼlumotlar soni"
 #: kcalc.cpp:511
 #, kde-format
 msgid "Sum of all data items"
-msgstr "Hamma sonlarning yigʻindisi"
+msgstr "Barça maʼlumotlar yiğindisi"
 
 #: kcalc.cpp:516
-#, fuzzy, kde-format
-#| msgid "Mean"
+#, kde-format
 msgctxt "Mean"
 msgid "Mea"
-msgstr "Oʻrtacha"
+msgstr "Mea"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbMean)
 #: kcalc.cpp:516 kcalc.ui:833
 #, kde-format
 msgid "Mean"
-msgstr "Oʻrtacha"
+msgstr "Örtaça qiymat"
 
 #: kcalc.cpp:517
 #, kde-format
 msgid "Sum of all data items squared"
-msgstr "Hamma sonlar kvadratining yigʻindisi"
+msgstr "Barça maʼlumotlar kvadratlarining yiğindisi"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbSd)
 #: kcalc.cpp:522 kcalc.ui:1075
 #, kde-format
 msgid "Standard deviation"
-msgstr ""
+msgstr "Standart çetlaniş"
 
 #: kcalc.cpp:523
 #, kde-format
 msgid "Sample standard deviation"
-msgstr ""
+msgstr "Tanlanma standart çetlanişi"
 
 #: kcalc.cpp:531
 #, kde-format
 msgctxt "Enter data"
 msgid "Dat"
-msgstr ""
+msgstr "Dat"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbDat)
 #: kcalc.cpp:531 kcalc.ui:865
-#, fuzzy, kde-format
+#, kde-format
 msgid "Enter data"
-msgstr "Malumotlarni kiritish"
+msgstr "Maʼlumotlarni kiritiş"
 
 #: kcalc.cpp:532
 #, kde-format
 msgctxt "Delete last data item"
 msgid "CDat"
-msgstr ""
+msgstr "CDat"
 
 #: kcalc.cpp:532
 #, kde-format
 msgid "Delete last data item"
-msgstr "Oxirgi sonni oʻchirish"
+msgstr "Oxirgi kiritilgan maʼlumotni öçiriş"
 
 #: kcalc.cpp:593
-#, fuzzy, kde-format
-#| msgid "Modulo"
+#, kde-format
 msgctxt "Modulo"
 msgid "mod"
-msgstr "Modul"
+msgstr "mod"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbMod)
 #: kcalc.cpp:593 kcalc.ui:629
 #, kde-format
 msgid "Modulo"
-msgstr "Modul"
+msgstr "Böliş qoldiği (modul)"
 
 #: kcalc.cpp:594
 #, kde-format
 msgctxt "Integer division"
 msgid "IntDiv"
-msgstr ""
+msgstr "IntDiv"
 
 #: kcalc.cpp:594
 #, kde-format
 msgid "Integer division"
-msgstr ""
+msgstr "Butun böliş"
 
 #: kcalc.cpp:600
 #, kde-format
 msgctxt "Reciprocal"
 msgid "1/x"
-msgstr ""
+msgstr "1/x"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbReci)
 #: kcalc.cpp:600 kcalc.ui:970
-#, fuzzy, kde-format
+#, kde-format
 msgid "Reciprocal"
 msgstr "Teskari qiymat"
 
@@ -783,18 +765,18 @@ msgstr "Teskari qiymat"
 #, kde-format
 msgctxt "n Choose m"
 msgid "nCm"
-msgstr ""
+msgstr "nCm"
 
 #: kcalc.cpp:601
-#, fuzzy, kde-format
+#, kde-format
 msgid "n Choose m"
-msgstr "Roʻyxatdan tanlash"
+msgstr "n dan m ta kombinatsiya (binom koeffitsiyenti)"
 
 #: kcalc.cpp:606
 #, kde-format
 msgctxt "Factorial"
 msgid "x!"
-msgstr ""
+msgstr "x!"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbFactorial)
 #: kcalc.cpp:606 kcalc.ui:849
@@ -805,13 +787,13 @@ msgstr "Faktorial"
 #: kcalc.cpp:607
 #, kde-format
 msgid "Gamma"
-msgstr ""
+msgstr "Gamma-funksiya"
 
 #: kcalc.cpp:613
 #, kde-format
 msgctxt "Square"
 msgid "x<sup>2</sup>"
-msgstr ""
+msgstr "x<sup>2</sup>"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbSquare)
 #: kcalc.cpp:613 kcalc.ui:492
@@ -822,120 +804,113 @@ msgstr "Kvadrat"
 #: kcalc.cpp:614
 #, kde-format
 msgid "Third power"
-msgstr "Kub"
+msgstr "Kub (uçinçi daraja)"
 
 #: kcalc.cpp:621
 #, kde-format
 msgctxt "x to the power of y"
 msgid "x<sup>y</sup>"
-msgstr ""
+msgstr "x<sup>y</sup>"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbPower)
 #: kcalc.cpp:621 kcalc.ui:1123
 #, kde-format
 msgid "x to the power of y"
-msgstr ""
+msgstr "x ning y-darajasi"
 
 #: kcalc.cpp:622
 #, kde-format
 msgctxt "x to the power of 1/y"
 msgid "x<sup>1/y</sup>"
-msgstr ""
+msgstr "x<sup>1/y</sup>"
 
 #: kcalc.cpp:622
 #, kde-format
 msgid "x to the power of 1/y"
-msgstr ""
+msgstr "x ning 1/y darajasi"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbEE)
 #: kcalc.cpp:632 kcalc.ui:610
 #, kde-format
 msgid "Exponent"
-msgstr "Daraja"
+msgstr "Daraja körsatkiçi"
 
 #: kcalc.cpp:948
 #, kde-format
 msgctxt "Second function mode"
 msgid "Shift"
-msgstr ""
+msgstr "Shift"
 
 #: kcalc.cpp:1255 kcalc.cpp:1256
-#, fuzzy, kde-format
-#| msgid "Memory recall"
+#, kde-format
 msgctxt "Memory cleared"
 msgid "M cleared"
-msgstr "Xotiradan qoʻyish"
+msgstr "Xotira tozalandi"
 
 #: kcalc.cpp:1525
-#, fuzzy, kde-format
-#| msgid "Number of data entered"
+#, kde-format
 msgid "Number of data entered = "
-msgstr "Kiritilgan maʼlumotlar soni"
+msgstr "Kiritilgan maʼlumotlar soni = "
 
 #: kcalc.cpp:1526
-#, fuzzy, kde-format
-#| msgid "Number of data entered"
+#, kde-format
 msgid "Number of data entered ="
-msgstr "Kiritilgan maʼlumotlar soni"
+msgstr "Kiritilgan maʼlumotlar soni ="
 
 #: kcalc.cpp:1531
-#, fuzzy, kde-format
-#| msgid "Sum of all data items"
+#, kde-format
 msgid "Sum of all data items ="
-msgstr "Hamma sonlarning yigʻindisi"
+msgstr "Barça maʼlumotlar yiğindisi ="
 
 #: kcalc.cpp:1550
-#, fuzzy, kde-format
-#| msgid "Mean"
+#, kde-format
 msgid "Mean = "
-msgstr "Oʻrtacha"
+msgstr "Örtaça qiymat = "
 
 #: kcalc.cpp:1554
 #, kde-format
 msgid "Sum of squares ="
-msgstr ""
+msgstr "Kvadratlar yiğindisi ="
 
 #: kcalc.cpp:1597
-#, fuzzy, kde-format
-#| msgid "Median"
+#, kde-format
 msgid "Median ="
-msgstr "Mediana"
+msgstr "Mediana ="
 
 #: kcalc.cpp:1598
-#, fuzzy, kde-format
-#| msgid "Mean"
+#, kde-format
 msgid "Median = "
-msgstr "Oʻrtacha"
+msgstr "Mediana = "
 
 #: kcalc.cpp:1632 kcalc.cpp:1633
 #, kde-format
 msgid "DAT ["
-msgstr ""
+msgstr "DAT ["
 
 #: kcalc.cpp:1632 kcalc.cpp:1633
 #, kde-format
 msgid "] = "
-msgstr ""
+msgstr "] = "
 
 #: kcalc.cpp:1640 kcalc.cpp:1642 kcalc.cpp:1643
 #, kde-format
 msgid "Last stat data erased"
-msgstr ""
+msgstr "Oxirgi statistik maʼlumot öçirildi"
 
 #: kcalc.cpp:1655 kcalc.cpp:1658 kcalc.cpp:1659
 #, kde-format
 msgid "Stat mem cleared"
-msgstr ""
+msgstr "Statistik xotira tozalandi"
 
 #: kcalc.cpp:1713
 #, kde-format
 msgid "General Settings"
-msgstr "Umumiy moslamalar"
+msgstr "Umumiy sozlamalar"
 
 #: kcalc.cpp:1717
 #, kde-format
 msgid "Fonts"
-msgstr ""
+msgstr "Şriftlar"
 
 #: kcalc.cpp:1721
 #, kde-format
@@ -945,12 +920,12 @@ msgstr "Ranglar"
 #: kcalc.cpp:1721
 #, kde-format
 msgid "Button & Display Colors"
-msgstr "Tugmalar va koʻrsatish ranglari"
+msgstr "Tugmalar va displey ranglari"
 
 #: kcalc.cpp:1753
-#, fuzzy, kde-format
+#, kde-format
 msgid "Define Constants"
-msgstr "Doimiylar moslamasi"
+msgstr "Doimiylarni belgilaş"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KCalculator)
 #: kcalc.cpp:2971 kcalc.ui:20
@@ -961,209 +936,205 @@ msgstr "KCalc"
 #: kcalc.cpp:2973
 #, kde-format
 msgid "KDE Calculator"
-msgstr "Kalkulyator"
+msgstr "KDE kalkulyatori"
 
 #: kcalc.cpp:2975
-#, fuzzy, kde-format
-#| msgid ""
-#| "(c) 2003-2005, Klaus Niederkrüger\n"
-#| "(c) 1996-2000, Bernd Johannes Wuebben\n"
-#| "(c) 2000-2005, The KDE Team"
+#, kde-format
 msgid ""
 "Copyright © 2008-2013, Evan Teran\n"
 "Copyright © 2000-2026, The KDE Team\n"
 "Copyright © 2003-2005, Klaus Niederkrüger\n"
 "Copyright © 1996-2000, Bernd Johannes Wuebben"
 msgstr ""
-"(C) 2003-2005, Klaus Niderkryuger (Klaus Niederkrüger)\n"
-"(C) 1996-2000, Bernd Yoxannes Vuebben (Bernd Johannes Wuebben)\n"
-"(C) 2000-2005, KDE jamoasi"
+"Mualliflik huquqi © 2008-2013, Evan Teran\n"
+"Mualliflik huquqi © 2000-2026, KDE Jamoasi\n"
+"Mualliflik huquqi © 2003-2005, Klaus Niederkrüger\n"
+"Mualliflik huquqi © 1996-2000, Bernd Johannes Wuebben"
 
 #: kcalc.cpp:2986
 #, kde-format
 msgid "Gabriel Barrantes"
-msgstr ""
+msgstr "Gabriel Barrantes"
 
 #: kcalc.cpp:2986
 #, kde-format
 msgid "Maintainer"
-msgstr ""
+msgstr "Taʼminotçi"
 
 #: kcalc.cpp:2987
 #, kde-format
 msgid "Klaus Niederkrüger"
-msgstr ""
+msgstr "Klaus Niederkrüger"
 
 #: kcalc.cpp:2992
 #, kde-format
 msgid "Bernd Johannes Wuebben"
-msgstr ""
+msgstr "Bernd Johannes Wuebben"
 
 #: kcalc.cpp:2993
 #, kde-format
 msgid "Evan Teran"
-msgstr ""
+msgstr "Evan Teran"
 
 #: kcalc.cpp:2994
 #, kde-format
 msgid "Espen Sand"
-msgstr ""
+msgstr "Espen Sand"
 
 #: kcalc.cpp:2995
 #, kde-format
 msgid "Chris Howells"
-msgstr ""
+msgstr "Chris Howells"
 
 #: kcalc.cpp:2996
 #, kde-format
 msgid "Aaron J. Seigo"
-msgstr ""
+msgstr "Aaron J. Seigo"
 
 #: kcalc.cpp:2997
 #, kde-format
 msgid "Charles Samuels"
-msgstr ""
+msgstr "Charles Samuels"
 
 #: kcalc.cpp:2999
 #, kde-format
 msgid "René Mérou"
-msgstr ""
+msgstr "René Mérou"
 
 #: kcalc.cpp:3006
 #, kde-format
 msgid "Michel Marti"
-msgstr ""
+msgstr "Michel Marti"
 
 #: kcalc.cpp:3007
 #, kde-format
 msgid "David Johnson"
-msgstr ""
+msgstr "David Johnson"
 
 #: kcalc.cpp:3008
 #, kde-format
 msgid "Niklas Freund"
-msgstr ""
+msgstr "Niklas Freund"
 
 #. i18n: ectx: label, entry (ForeColor), group (Colors)
 #: kcalc.kcfg:15
 #, kde-format
 msgid "The foreground color of the display."
-msgstr ""
+msgstr "Displey matnining rangi."
 
 #. i18n: ectx: label, entry (BackColor), group (Colors)
 #: kcalc.kcfg:21
 #, kde-format
 msgid "The background color of the display."
-msgstr ""
+msgstr "Displey orqa fonining rangi."
 
 #. i18n: ectx: label, entry (NumberButtonsColor), group (Colors)
 #: kcalc.kcfg:26
 #, kde-format
 msgid "The color of number buttons."
-msgstr ""
+msgstr "Raqamli tugmalar rangi."
 
 #. i18n: ectx: label, entry (FunctionButtonsColor), group (Colors)
 #: kcalc.kcfg:32
 #, kde-format
 msgid "The color of function buttons."
-msgstr ""
+msgstr "Funksiya tugmalari rangi."
 
 #. i18n: ectx: label, entry (StatButtonsColor), group (Colors)
 #: kcalc.kcfg:36
 #, kde-format
 msgid "The color of statistical buttons."
-msgstr ""
+msgstr "Statistik tugmalar rangi."
 
 #. i18n: ectx: label, entry (HexButtonsColor), group (Colors)
 #: kcalc.kcfg:40
 #, kde-format
 msgid "The color of hex buttons."
-msgstr ""
+msgstr "Ön oltilik tugmalar rangi."
 
 #. i18n: ectx: label, entry (MemoryButtonsColor), group (Colors)
 #: kcalc.kcfg:44
 #, kde-format
 msgid "The color of memory buttons."
-msgstr ""
+msgstr "Xotira tugmalari rangi."
 
 #. i18n: ectx: label, entry (OperationButtonsColor), group (Colors)
 #: kcalc.kcfg:48
 #, kde-format
 msgid "The color of operation buttons."
-msgstr ""
+msgstr "Amallar tugmalari rangi."
 
 #. i18n: ectx: label, entry (ConstantsButtonsColor), group (Colors)
 #: kcalc.kcfg:52
-#, fuzzy, kde-format
-#| msgid "&Constants Buttons"
+#, kde-format
 msgid "The color of constants buttons."
-msgstr "Do&imiylar tugmalari"
+msgstr "Doimiylar tugmalari rangi."
 
 #. i18n: ectx: label, entry (NumberFontsColor), group (Colors)
 #: kcalc.kcfg:56
 #, kde-format
 msgid "The color of number fonts."
-msgstr ""
+msgstr "Raqamli tugmalar şriftining rangi."
 
 #. i18n: ectx: label, entry (FunctionFontsColor), group (Colors)
 #: kcalc.kcfg:62
 #, kde-format
 msgid "The color of function fonts."
-msgstr ""
+msgstr "Funksiya tugmalari şriftining rangi."
 
 #. i18n: ectx: label, entry (StatFontsColor), group (Colors)
 #: kcalc.kcfg:66
 #, kde-format
 msgid "The color of statistical fonts."
-msgstr ""
+msgstr "Statistik tugmalar şriftining rangi."
 
 #. i18n: ectx: label, entry (HexFontsColor), group (Colors)
 #: kcalc.kcfg:70
 #, kde-format
 msgid "The color of hex fonts."
-msgstr ""
+msgstr "Ön oltilik tugmalar şriftining rangi."
 
 #. i18n: ectx: label, entry (MemoryFontsColor), group (Colors)
 #: kcalc.kcfg:74
 #, kde-format
 msgid "The color of memory fonts."
-msgstr ""
+msgstr "Xotira tugmalari şriftining rangi."
 
 #. i18n: ectx: label, entry (OperationFontsColor), group (Colors)
 #: kcalc.kcfg:78
 #, kde-format
 msgid "The color of operation font."
-msgstr ""
+msgstr "Amallar tugmalari şriftining rangi."
 
 #. i18n: ectx: label, entry (ConstantsFontsColor), group (Colors)
 #: kcalc.kcfg:82
 #, kde-format
 msgid "The color of constants fonts."
-msgstr ""
+msgstr "Doimiylar tugmalari şriftining rangi."
 
 #. i18n: ectx: label, entry (ButtonFont), group (Font)
 #: kcalc.kcfg:88
 #, kde-format
 msgid "The font to use for the buttons."
-msgstr ""
+msgstr "Tugmalardagi yozuvlar uçun işlatiladigan şrift."
 
 #. i18n: ectx: label, entry (DisplayFont), group (Font)
 #: kcalc.kcfg:92
 #, kde-format
 msgid "The font to use in the display."
-msgstr ""
+msgstr "Displeydagi raqamlar uçun işlatiladigan şrift."
 
 #. i18n: ectx: label, entry (HistoryFont), group (Font)
 #: kcalc.kcfg:99
 #, kde-format
 msgid "The font to use in the history."
-msgstr ""
+msgstr "Tarix oynasida işlatiladigan şrift."
 
 #. i18n: ectx: label, entry (Precision), group (Precision)
 #: kcalc.kcfg:105
 #, kde-format
 msgid "Maximum number of digits displayed."
-msgstr ""
+msgstr "Körsatiladigan maksimal raqamlar soni."
 
 #. i18n: ectx: whatsthis, entry (Precision), group (Precision)
 #: kcalc.kcfg:111
@@ -1176,42 +1147,48 @@ msgid ""
 "\ti.e. notation of the type 2.34e12.\n"
 "      "
 msgstr ""
+"\n"
+"\tKCalc displeyga siğadigan raqamlar sonidan ança köp raqamlar bilan\n"
+"\thisoblay oladi. Uşbu sozlama KCalc ilmiy yozuvdan, yaʼni 2.34e12\n"
+"\tturidagi yozuvdan foydalanişni boşlaşidan oldin körsatiladigan\n"
+"\tmaksimal raqamlar sonini belgilaydi.\n"
+"      "
 
 #. i18n: ectx: label, entry (FixedPrecision), group (Precision)
 #: kcalc.kcfg:117
 #, kde-format
 msgid "Number of fixed decimal digits."
-msgstr ""
+msgstr "Kasr qismidagi qatʼiy belgilangan raqamlar soni."
 
 #. i18n: ectx: label, entry (Fixed), group (Precision)
 #: kcalc.kcfg:121
 #, kde-format
 msgid "Whether to use fixed decimal places."
-msgstr ""
+msgstr "Kasr qismida qatʼiy belgilangan xonalar sonidan foydalaniş."
 
 #. i18n: ectx: label, entry (Beep), group (General)
 #: kcalc.kcfg:127
 #, kde-format
 msgid "Whether to beep on error."
-msgstr ""
+msgstr "Xatolikda tovuşli signal çalişni belgilaydi."
 
 #. i18n: ectx: label, entry (CaptionResult), group (General)
 #: kcalc.kcfg:131
 #, kde-format
 msgid "Whether to show the result in the window title."
-msgstr ""
+msgstr "Natijani oyna sarlavhasida körsatişni belgilaydi."
 
 #. i18n: ectx: label, entry (GroupDigits), group (General)
 #: kcalc.kcfg:135
 #, kde-format
 msgid "Whether to group digits."
-msgstr ""
+msgstr "Raqamlar guruhini ajratuvçini körsatiş."
 
 #. i18n: ectx: label, entry (TwosComplement), group (General)
 #: kcalc.kcfg:139
 #, kde-format
 msgid "Whether to use Two's Complement for non-decimal numbers."
-msgstr ""
+msgstr "Önlik bölmagan sonlar uçun ikkilik töldiruvçi koddan foydalaniş."
 
 #. i18n: ectx: whatsthis, entry (TwosComplement), group (General)
 #: kcalc.kcfg:144
@@ -1223,44 +1200,50 @@ msgid ""
 "        negative numbers in computers.\n"
 "      "
 msgstr ""
+"\n"
+"        Ikkilik, sakkizlik va ön oltilik sonlar uçun ikkilik töldiruvçi "
+"(Two's Complement)\n"
+"        yozuvidan foydalanişni tanlang. Bu kompyuterlarda manfiy sonlarni\n"
+"        ifodalaşning keng tarqalgan usulidir.\n"
+"      "
 
 #. i18n: ectx: label, entry (CalculatorMode), group (General)
 #: kcalc.kcfg:150
-#, fuzzy, kde-format
-#| msgid "KDE Calculator"
+#, kde-format
 msgid "Easy Calculator Mode"
-msgstr "Kalkulyator"
+msgstr "Oddiy kalkulyator rejimi"
 
 #. i18n: ectx: whatsthis, entry (CalculatorMode), group (General)
 #: kcalc.kcfg:151
 #, kde-format
 msgid "A very simple mode where only the basic calculator buttons are shown"
-msgstr ""
+msgstr "Faqat asosiy hisoblaş tugmalari körsatiladigan juda oddiy rejim"
 
 #. i18n: ectx: label, entry (CalculatorMode), group (General)
 #: kcalc.kcfg:154
 #, kde-format
 msgid "Science Calculator Mode"
-msgstr ""
+msgstr "Ilmiy kalkulyator rejimi"
 
 #. i18n: ectx: whatsthis, entry (CalculatorMode), group (General)
 #: kcalc.kcfg:155
 #, kde-format
 msgid "Mode with science buttons and optional constants buttons"
-msgstr ""
+msgstr "Ilmiy hisoblaş tugmalari va ixtiyoriy doimiylar tugmalariga ega rejim"
 
 #. i18n: ectx: label, entry (CalculatorMode), group (General)
 #: kcalc.kcfg:158
-#, fuzzy, kde-format
-#| msgid "&Statistic Buttons"
+#, kde-format
 msgid "Statistic Calculator Mode"
-msgstr "Statistika tu&gmalari"
+msgstr "Statistik kalkulyator rejimi"
 
 #. i18n: ectx: whatsthis, entry (CalculatorMode), group (General)
 #: kcalc.kcfg:159
 #, kde-format
 msgid "Mode with additional statistics buttons and optional constants buttons"
 msgstr ""
+"Qöşimça statistik hisoblaş tugmalari va ixtiyoriy doimiylar tugmalariga ega "
+"rejim"
 
 #. i18n: ectx: whatsthis, entry (CalculatorMode), group (General)
 #: kcalc.kcfg:163
@@ -1268,49 +1251,51 @@ msgstr ""
 msgid ""
 "Mode with logic buttons and selectable base. Optional bit edit available."
 msgstr ""
+"Mantiqiy amal tugmalari va sanoq tizimini tanlaş imkoniyatiga ega rejim. "
+"Ixtiyoriy bit tahrirlovçisi mavjud."
 
 #. i18n: ectx: label, entry (ShowBitset), group (General)
 #: kcalc.kcfg:168
 #, kde-format
 msgid "Whether to show the bit edit widget."
-msgstr ""
+msgstr "Bitlarni tahrirlaş panelini körsatiş."
 
 #. i18n: ectx: label, entry (ShowConstants), group (General)
 #: kcalc.kcfg:172
 #, kde-format
 msgid "Whether to show constant buttons."
-msgstr ""
+msgstr "Doimiylar tugmalarini körsatiş."
 
 #. i18n: ectx: label, entry (ShowHistory), group (General)
 #: kcalc.kcfg:176
-#, fuzzy, kde-format
-#| msgid "Show &result in window title"
+#, kde-format
 msgid "Whether to show the history window."
-msgstr "&Natijani oyna sarlavhasida koʻrsatish"
+msgstr "Tarix oynasini körsatiş."
 
 #. i18n: ectx: label, entry (AngleMode), group (General)
 #: kcalc.kcfg:180
 #, kde-format
 msgid "Degrees, radians or grads"
-msgstr ""
+msgstr "Darajalar, radianlar yoki gradlar"
 
 #. i18n: ectx: label, entry (BaseMode), group (General)
 #: kcalc.kcfg:184
 #, kde-format
 msgid "Numeric base"
-msgstr ""
+msgstr "Sanoq tizimi asosi"
 
 #. i18n: ectx: label, entry (ForceScientificNotation), group (General)
 #: kcalc.kcfg:188
 #, kde-format
 msgid "Force to show calculation results in scientific notation."
 msgstr ""
+"Hisoblaş natijalarini majburiy ravişda ilmiy (eksponensial) yozuvda körsatiş."
 
 #. i18n: ectx: label, entry (BinaryGrouping), group (Grouping)
 #: kcalc.kcfg:194
 #, kde-format
 msgid "Binary figures will be separated by a whitespace after every Xth digit."
-msgstr ""
+msgstr "Ikkilik raqamlar har X ta raqamdan keyin böş joy bilan ajratiladi."
 
 #. i18n: ectx: whatsthis, entry (BinaryGrouping), group (Grouping)
 #: kcalc.kcfg:199
@@ -1324,12 +1309,19 @@ msgid ""
 "            4, thus inserting a whitespace after every 4th digit.\n"
 "        "
 msgstr ""
+"\n"
+"            Osonroq öqiş uçun alohida raqamlarni vizual ravişda guruhlaş "
+"mumkin,\n"
+"            masalan 10111001 örniga sozlamani 4 ga örnatib har 4-raqamdan "
+"keyin böşliq qöyiş orqali\n"
+"            1011 1001 körinişida körsatişingiz mumkin.\n"
+"        "
 
 #. i18n: ectx: label, entry (OctalGrouping), group (Grouping)
 #: kcalc.kcfg:203
 #, kde-format
 msgid "Octal figures will be separated by a whitespace after every Xth digit."
-msgstr ""
+msgstr "Sakkizlik raqamlar har X ta raqamdan keyin böş joy bilan ajratiladi."
 
 #. i18n: ectx: whatsthis, entry (OctalGrouping), group (Grouping)
 #: kcalc.kcfg:208
@@ -1343,13 +1335,20 @@ msgid ""
 "            4, thus inserting a whitespace after every 4th digit.\n"
 "        "
 msgstr ""
+"\n"
+"            Osonroq öqiş uçun alohida raqamlarni vizual ravişda guruhlaş "
+"mumkin,\n"
+"            masalan 42140213 örniga sozlamani 4 ga örnatib har 4-raqamdan "
+"keyin böşliq qöyiş orqali\n"
+"            4214 0213 körinişida körsatişingiz mumkin.\n"
+"        "
 
 #. i18n: ectx: label, entry (HexadecimalGrouping), group (Grouping)
 #: kcalc.kcfg:212
 #, kde-format
 msgid ""
 "Hexadecimal figures will be separated by a whitespace after every Xth digit."
-msgstr ""
+msgstr "Ön oltilik raqamlar har X ta raqamdan keyin böş joy bilan ajratiladi."
 
 #. i18n: ectx: whatsthis, entry (HexadecimalGrouping), group (Grouping)
 #: kcalc.kcfg:217
@@ -1363,89 +1362,92 @@ msgid ""
 "            2, thus inserting a whitespace after every 2nd digit.\n"
 "        "
 msgstr ""
+"\n"
+"            Osonroq öqiş uçun alohida raqamlarni vizual ravişda guruhlaş "
+"mumkin,\n"
+"            masalan AF1C42 örniga sozlamani 2 ga örnatib har 2-raqamdan "
+"keyin böşliq qöyiş orqali\n"
+"            AF 1C 42 körinişida körsatişingiz mumkin.\n"
+"        "
 
 #. i18n: ectx: label, entry (nameConstant$(ConstIndex)), group (UserConstants)
 #: kcalc.kcfg:223
 #, kde-format
 msgid "Name of the user programmable constants."
-msgstr ""
+msgstr "Foydalanuvçi dasturlaydigan doimiylar nomi."
 
 #. i18n: ectx: label, entry (valueConstant$(ConstIndex)), group (UserConstants)
 #: kcalc.kcfg:242
 #, kde-format
 msgid "List of user programmable constants"
-msgstr ""
+msgstr "Foydalanuvçi dasturlaydigan doimiylar röyxati"
 
 #. i18n: ectx: property (text), widget (QLabel, base_label)
 #: kcalc.ui:173
-#, fuzzy, kde-format
-#| msgid "&Dec"
+#, kde-format
 msgid "Dec"
-msgstr "&10"
+msgstr "Dec"
 
 #. i18n: ectx: property (accessibleDescription), widget (KCalcDisplay, calc_display)
 #: kcalc.ui:348
-#, fuzzy, kde-format
-#| msgid "Select Display Font"
+#, kde-format
 msgid "Result Display"
-msgstr "Koʻrsatish shriftini tanlash"
+msgstr "Natija displeyi"
 
 #. i18n: ectx: property (toolTip), widget (KCalcBitset, mBitset)
 #: kcalc.ui:382
 #, kde-format
 msgid "Click on a Bit to toggle it."
-msgstr ""
+msgstr "Bit qiymatini almaştiriş uçun uning ustiga bosing."
 
 #. i18n: ectx: property (text), widget (QRadioButton, degRadio)
 #: kcalc.ui:405
 #, kde-format
 msgid "&Deg"
-msgstr ""
+msgstr "&Deg (Daraja)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radRadio)
 #: kcalc.ui:412
 #, kde-format
 msgid "&Rad"
-msgstr ""
+msgstr "&Rad (Radian)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, gradRadio)
 #: kcalc.ui:419
-#, fuzzy, kde-format
-#| msgid "Gradians"
+#, kde-format
 msgid "&Grad"
-msgstr "Gradian"
+msgstr "&Grad"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, numeralSystemComboBox)
 #: kcalc.ui:426
-#, fuzzy, kde-format
-#| msgid "Switch base to octal."
+#, kde-format
 msgid "Switch base"
-msgstr "Sakkizli sanoq tizimini ishlatish."
+msgstr "Sanoq tizimini almaştiriş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbSquare)
 #: kcalc.ui:495
 #, kde-format
 msgid "x2"
-msgstr ""
+msgstr "x²"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbB)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbB)
 #: kcalc.ui:508 kcalc.ui:511
 #, kde-format
 msgid "B"
-msgstr ""
+msgstr "B"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbOR)
 #: kcalc.ui:524
 #, kde-format
 msgid "Bitwise OR"
-msgstr ""
+msgstr "Bitli OR (YOKI)"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbOR)
 #: kcalc.ui:527
 #, kde-format
 msgid "OR"
-msgstr ""
+msgstr "OR"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbE)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbE)
@@ -1453,113 +1455,109 @@ msgstr ""
 #: kcalc.ui:540 kcalc.ui:543 kcalc.ui:616
 #, kde-format
 msgid "E"
-msgstr ""
+msgstr "E"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbSin)
 #: kcalc.ui:562
-#, fuzzy, kde-format
-#| msgid "Sine"
+#, kde-format
 msgid "Sin"
-msgstr "Sinus"
+msgstr "Sin"
 
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbSin)
 #: kcalc.ui:565
 #, kde-format
 msgid "S"
-msgstr ""
+msgstr "S"
 
 #. i18n: ectx: property (text), widget (KCalcConstButton, pbC2)
 #: kcalc.ui:578
 #, kde-format
 msgid "C2"
-msgstr "K2"
+msgstr "C2"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbC)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbC)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbCos)
 #. i18n: ectx: property (text), widget (KCalcButton, pbClear)
 #: kcalc.ui:594 kcalc.ui:597 kcalc.ui:957 kcalc.ui:1611
-#, fuzzy, kde-format
-#| msgid "C1"
+#, kde-format
 msgid "C"
-msgstr "K1"
+msgstr "C"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbEE)
 #: kcalc.ui:613
 #, kde-format
 msgid "EXP"
-msgstr ""
+msgstr "EXP"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbMod)
 #: kcalc.ui:632
-#, fuzzy, kde-format
-#| msgid "Modulo"
+#, kde-format
 msgid "Mod"
-msgstr "Modul"
+msgstr "Mod"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbNData)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbLn)
 #: kcalc.ui:648 kcalc.ui:995
 #, kde-format
 msgid "N"
-msgstr ""
+msgstr "N"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbLog)
 #: kcalc.ui:664
 #, kde-format
 msgid "Log"
-msgstr ""
+msgstr "Jurnal"
 
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbLog)
 #: kcalc.ui:667
 #, kde-format
 msgid "L"
-msgstr ""
+msgstr "L"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbTan)
 #: kcalc.ui:683
-#, fuzzy, kde-format
-#| msgid "Tangent"
+#, kde-format
 msgid "Tan"
-msgstr "Tangens"
+msgstr "Tan"
 
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbTan)
 #: kcalc.ui:686
 #, kde-format
 msgid "T"
-msgstr ""
+msgstr "T"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbF)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbF)
 #: kcalc.ui:699 kcalc.ui:702
 #, kde-format
 msgid "F"
-msgstr ""
+msgstr "I"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbAND)
 #: kcalc.ui:715
 #, kde-format
 msgid "Bitwise AND"
-msgstr ""
+msgstr "Bitli AND (VA)"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbAND)
 #: kcalc.ui:718
 #, kde-format
 msgid "AND"
-msgstr ""
+msgstr "AND"
 
 #. i18n: ectx: property (text), widget (KCalcConstButton, pbC6)
 #: kcalc.ui:731
 #, kde-format
 msgid "C6"
-msgstr "K6"
+msgstr "C6"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbA)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbA)
 #: kcalc.ui:747 kcalc.ui:750
 #, kde-format
 msgid "A"
-msgstr ""
+msgstr "Q"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbD)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbD)
@@ -1567,143 +1565,140 @@ msgstr ""
 #: kcalc.ui:763 kcalc.ui:766 kcalc.ui:871
 #, kde-format
 msgid "D"
-msgstr ""
+msgstr "D"
 
 #. i18n: ectx: property (text), widget (KCalcConstButton, pbC1)
 #: kcalc.ui:779
 #, kde-format
 msgid "C1"
-msgstr "K1"
+msgstr "C1"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbHyp)
 #: kcalc.ui:795
 #, kde-format
 msgid "Hyperbolic mode"
-msgstr "Goperbola usuli"
+msgstr "Giperbolik rejim"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbHyp)
 #: kcalc.ui:798
 #, kde-format
 msgid "Hyp"
-msgstr ""
+msgstr "Hyp"
 
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbHyp)
 #: kcalc.ui:801
 #, kde-format
 msgid "H"
-msgstr ""
+msgstr "H"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbXOR)
 #: kcalc.ui:817
 #, kde-format
 msgid "Bitwise XOR"
-msgstr ""
+msgstr "Bitli XOR (ISTISNOLI YOKI)"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbXOR)
 #: kcalc.ui:820
 #, kde-format
 msgid "XOR"
-msgstr ""
+msgstr "XOR"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbMean)
 #: kcalc.ui:836
-#, fuzzy, kde-format
-#| msgid "Mean"
+#, kde-format
 msgid "Mea"
-msgstr "Oʻrtacha"
+msgstr "Mea"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbFactorial)
 #: kcalc.ui:852
 #, kde-format
 msgid "x!"
-msgstr ""
+msgstr "x!"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbDat)
 #: kcalc.ui:868
 #, kde-format
 msgid "Dat"
-msgstr ""
+msgstr "Dat"
 
 #. i18n: ectx: property (text), widget (KCalcConstButton, pbC3)
 #: kcalc.ui:884
 #, kde-format
 msgid "C3"
-msgstr "K3"
+msgstr "C3"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbCmp)
 #: kcalc.ui:900
 #, kde-format
 msgid "One's complement"
-msgstr ""
+msgstr "Teskari kod (birlik töldiruvçi)"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbCmp)
 #: kcalc.ui:903
 #, kde-format
 msgid "Cmp"
-msgstr ""
+msgstr "Cmp"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbCSt)
 #: kcalc.ui:916
 #, kde-format
 msgid "Clear data store"
-msgstr ""
+msgstr "Maʼlumotlar xotirasini tozalaş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbCSt)
 #: kcalc.ui:919
 #, kde-format
 msgid "CSt"
-msgstr ""
+msgstr "CSt"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbRsh)
 #: kcalc.ui:932
 #, kde-format
 msgid "Right bit shift"
-msgstr ""
+msgstr "Bitlarni öngga suriş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbRsh)
 #: kcalc.ui:935
 #, kde-format
 msgid "Rsh"
-msgstr ""
+msgstr "Rsh"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbCos)
 #: kcalc.ui:954
-#, fuzzy, kde-format
-#| msgid "Cosine"
+#, kde-format
 msgid "Cos"
-msgstr "Kosinus"
+msgstr "Cos"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbReci)
 #: kcalc.ui:973
 #, kde-format
 msgid "1/X"
-msgstr ""
+msgstr "1/X"
 
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbReci)
 #: kcalc.ui:976
 #, kde-format
 msgid "R"
-msgstr ""
+msgstr "R"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbLn)
 #: kcalc.ui:992
 #, kde-format
 msgid "Ln"
-msgstr ""
+msgstr "Ln"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbI)
 #: kcalc.ui:1008
 #, kde-format
 msgid "Imaginary Unit"
-msgstr ""
+msgstr "Mavhum birlik"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbI)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbI)
 #: kcalc.ui:1011 kcalc.ui:1014
-#, fuzzy, kde-format
-#| msgid "Pi"
+#, kde-format
 msgid "i"
-msgstr "Pi"
+msgstr "i"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbMed)
 #: kcalc.ui:1027
@@ -1713,81 +1708,77 @@ msgstr "Mediana"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbMed)
 #: kcalc.ui:1030
-#, fuzzy, kde-format
-#| msgid "Median"
+#, kde-format
 msgid "Med"
-msgstr "Mediana"
+msgstr "Med"
 
 #. i18n: ectx: property (text), widget (KCalcConstButton, pbC5)
 #: kcalc.ui:1043
 #, kde-format
 msgid "C5"
-msgstr "K5"
+msgstr "C5"
 
 #. i18n: ectx: property (text), widget (KCalcConstButton, pbC4)
 #: kcalc.ui:1059
 #, kde-format
 msgid "C4"
-msgstr "K4"
+msgstr "C4"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbSd)
 #: kcalc.ui:1078
 #, kde-format
 msgid "SD"
-msgstr ""
+msgstr "SD"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbLsh)
 #: kcalc.ui:1091
 #, kde-format
 msgid "Left bit shift"
-msgstr ""
+msgstr "Bitlarni çapga suriş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbLsh)
 #: kcalc.ui:1094
 #, kde-format
 msgid "Lsh"
-msgstr ""
+msgstr "Lsh"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbSqrt)
 #: kcalc.ui:1110
 #, kde-format
 msgid "sqrt"
-msgstr ""
+msgstr "√"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbPower)
 #: kcalc.ui:1126
 #, kde-format
 msgid "pow"
-msgstr ""
+msgstr "xⁿ"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb6)
 #: kcalc.ui:1166
-#, fuzzy, kde-format
-#| msgid "Sine"
+#, kde-format
 msgid "Six"
-msgstr "Sinus"
+msgstr "Olti"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb6)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb6)
 #: kcalc.ui:1169 kcalc.ui:1172
-#, fuzzy, kde-format
-#| msgid "C6"
+#, kde-format
 msgid "6"
-msgstr "K6"
+msgstr "6"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb2)
 #: kcalc.ui:1185
 #, kde-format
 msgid "Two"
-msgstr ""
+msgstr "Ikki"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb2)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb2)
 #: kcalc.ui:1188 kcalc.ui:1191
-#, fuzzy, kde-format
-#| msgid "C2"
+#, kde-format
 msgid "2"
-msgstr "K2"
+msgstr "2"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbPercent)
 #: kcalc.ui:1204
@@ -1797,8 +1788,7 @@ msgstr "Foiz"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbPercent)
 #: kcalc.ui:1207
-#, fuzzy, kde-format
-#| msgid "Percent"
+#, kde-format
 msgid "Percentage"
 msgstr "Foiz"
 
@@ -1806,180 +1796,173 @@ msgstr "Foiz"
 #: kcalc.ui:1210
 #, no-c-format, kde-format
 msgid "%"
-msgstr ""
+msgstr "%"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb9)
 #: kcalc.ui:1223
 #, kde-format
 msgid "Nine"
-msgstr ""
+msgstr "Töqqiz"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb9)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb9)
 #: kcalc.ui:1226 kcalc.ui:1229
 #, kde-format
 msgid "9"
-msgstr ""
+msgstr "9"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb4)
 #: kcalc.ui:1242
 #, kde-format
 msgid "Four"
-msgstr ""
+msgstr "Tört"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb4)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb4)
 #: kcalc.ui:1245 kcalc.ui:1248
-#, fuzzy, kde-format
-#| msgid "C4"
+#, kde-format
 msgid "4"
-msgstr "K4"
+msgstr "4"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb5)
 #: kcalc.ui:1261
 #, kde-format
 msgid "Five"
-msgstr ""
+msgstr "Beş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb5)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb5)
 #: kcalc.ui:1264 kcalc.ui:1267
-#, fuzzy, kde-format
-#| msgid "C5"
+#, kde-format
 msgid "5"
-msgstr "K5"
+msgstr "5"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbMinus)
 #: kcalc.ui:1280
-#, fuzzy, kde-format
-#| msgid "Misc"
+#, kde-format
 msgid "Minus"
-msgstr "Har xil"
+msgstr "Minus"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbMinus)
 #: kcalc.ui:1283
-#, fuzzy, kde-format
-#| msgid "Subtraction"
+#, kde-format
 msgid "Subtract"
-msgstr "Ayirish"
+msgstr "Ayiriş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbMinus)
 #: kcalc.ui:1286
 #, kde-format
 msgctxt "- calculator button"
 msgid "−"
-msgstr ""
+msgstr "−"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbPlus)
 #: kcalc.ui:1299
 #, kde-format
 msgid "Plus"
-msgstr ""
+msgstr "Plyus"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbPlus)
 #: kcalc.ui:1302
 #, kde-format
 msgid "Add"
-msgstr ""
+msgstr "Qöşiş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbPlus)
 #: kcalc.ui:1305
 #, kde-format
 msgctxt "+ calculator button"
 msgid "+"
-msgstr ""
+msgstr "+"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb1)
 #: kcalc.ui:1318
 #, kde-format
 msgid "One"
-msgstr ""
+msgstr "Bir"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb1)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb1)
 #: kcalc.ui:1321 kcalc.ui:1324
-#, fuzzy, kde-format
-#| msgid "C1"
+#, kde-format
 msgid "1"
-msgstr "K1"
+msgstr "1"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbDivision)
 #: kcalc.ui:1337
 #, kde-format
 msgid "Division"
-msgstr "Boʻlish"
+msgstr "Böliş"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbDivision)
 #: kcalc.ui:1340
 #, kde-format
 msgid "Divide"
-msgstr ""
+msgstr "Böliş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbDivision)
 #: kcalc.ui:1343
 #, kde-format
 msgid "÷"
-msgstr ""
+msgstr "÷"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbMultiplication)
 #: kcalc.ui:1356
 #, kde-format
 msgid "Multiplication"
-msgstr "Koʻpaytirish"
+msgstr "Köpaytiriş"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbMultiplication)
 #: kcalc.ui:1359
-#, fuzzy, kde-format
-#| msgid "Multiplication"
+#, kde-format
 msgid "Multiply"
-msgstr "Koʻpaytirish"
+msgstr "Köpaytiriş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbMultiplication)
 #: kcalc.ui:1362
 #, kde-format
 msgid "×"
-msgstr ""
+msgstr "×"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb0)
 #: kcalc.ui:1375
 #, kde-format
 msgid "Zero"
-msgstr ""
+msgstr "Nol"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb0)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb0)
 #: kcalc.ui:1378 kcalc.ui:1381
 #, kde-format
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbPeriod)
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbPeriod)
 #: kcalc.ui:1394 kcalc.ui:1397
 #, kde-format
 msgid "Decimal point"
-msgstr ""
+msgstr "Önlik nuqta (vergul)"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbPeriod)
 #: kcalc.ui:1400
 #, kde-format
 msgctxt ". calculator button"
 msgid "."
-msgstr ""
+msgstr "."
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb3)
 #: kcalc.ui:1413
 #, kde-format
 msgid "Three"
-msgstr ""
+msgstr "Uç"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb3)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb3)
 #: kcalc.ui:1416 kcalc.ui:1419
-#, fuzzy, kde-format
-#| msgid "C3"
+#, kde-format
 msgid "3"
-msgstr "K3"
+msgstr "3"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbEqual)
 #: kcalc.ui:1432
@@ -1991,226 +1974,223 @@ msgstr "Natija"
 #: kcalc.ui:1435
 #, kde-format
 msgid "Equals"
-msgstr ""
+msgstr "Teng"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbEqual)
 #: kcalc.ui:1438
 #, kde-format
 msgctxt "= calculator button"
 msgid "="
-msgstr ""
+msgstr "="
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb7)
 #: kcalc.ui:1451
 #, kde-format
 msgid "Seven"
-msgstr ""
+msgstr "Yetti"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb7)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb7)
 #: kcalc.ui:1454 kcalc.ui:1457
 #, kde-format
 msgid "7"
-msgstr ""
+msgstr "7"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pb8)
 #: kcalc.ui:1470
 #, kde-format
 msgid "Eight"
-msgstr ""
+msgstr "Sakkiz"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pb8)
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pb8)
 #: kcalc.ui:1473 kcalc.ui:1476
 #, kde-format
 msgid "8"
-msgstr ""
+msgstr "8"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbAllClear)
 #: kcalc.ui:1516
 #, kde-format
 msgid "Clear all"
-msgstr "Hammasini tozalash"
+msgstr "Hammasini tozalaş"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbAllClear)
 #: kcalc.ui:1519
-#, fuzzy, kde-format
-#| msgid "Memory recall"
+#, kde-format
 msgid "All clear"
-msgstr "Xotiradan qoʻyish"
+msgstr "Hammasini tozalaş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbAllClear)
 #: kcalc.ui:1522
 #, kde-format
 msgid "AC"
-msgstr ""
+msgstr "AC"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbMemClear)
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbMemClear)
 #: kcalc.ui:1535 kcalc.ui:1538
-#, fuzzy, kde-format
-#| msgid "Memory recall"
+#, kde-format
 msgid "Memory clear"
-msgstr "Xotiradan qoʻyish"
+msgstr "Xotirani tozalaş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbMemClear)
 #: kcalc.ui:1541
 #, kde-format
 msgid "MC"
-msgstr ""
+msgstr "MC"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbMemRecall)
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbMemRecall)
 #: kcalc.ui:1554 kcalc.ui:1557
 #, kde-format
 msgid "Memory recall"
-msgstr "Xotiradan qoʻyish"
+msgstr "Xotiradan öqiş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbMemRecall)
 #: kcalc.ui:1560
 #, kde-format
 msgid "MR"
-msgstr ""
+msgstr "MR"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbPlusMinus)
 #: kcalc.ui:1573
 #, kde-format
 msgid "Change sign"
-msgstr ""
+msgstr "Işorani özgartiriş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbPlusMinus)
 #: kcalc.ui:1576
 #, kde-format
 msgid "+/−"
-msgstr ""
+msgstr "+/−"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbParenOpen)
 #: kcalc.ui:1589
 #, kde-format
 msgid "Open parenthesis"
-msgstr ""
+msgstr "Qavsni oçiş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbParenOpen)
 #: kcalc.ui:1592
 #, kde-format
 msgctxt "( calculator button"
 msgid "("
-msgstr ""
+msgstr "("
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbClear)
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbClear)
 #: kcalc.ui:1605 kcalc.ui:1608
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clear"
-msgstr "Hammasini tozalash"
+msgstr "Tozalaş"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbMemPlusMinus)
 #: kcalc.ui:1624
-#, fuzzy, kde-format
-#| msgid "Add display to memory"
+#, kde-format
 msgid "Add to memory"
-msgstr "Xotiraga yozish"
+msgstr "Xotiradagi songa qöşiş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbMemPlusMinus)
 #: kcalc.ui:1627
 #, kde-format
 msgid "M+"
-msgstr ""
+msgstr "M+"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbMemStore)
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbMemStore)
 #: kcalc.ui:1640 kcalc.ui:1643
 #, kde-format
 msgid "Memory store"
-msgstr "Xotirada saqlash"
+msgstr "Xotirada saqlaş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbMemStore)
 #: kcalc.ui:1646
 #, kde-format
 msgid "MS"
-msgstr ""
+msgstr "MS"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbParenClose)
 #: kcalc.ui:1659
 #, kde-format
 msgid "Close parenthesis"
-msgstr ""
+msgstr "Qavsni yopiş"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbParenClose)
 #: kcalc.ui:1662
 #, kde-format
 msgctxt ") calculator button"
 msgid ")"
-msgstr ""
+msgstr ")"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbBackspace)
 #: kcalc.ui:1675
 #, kde-format
 msgid "Return"
-msgstr ""
+msgstr "Return"
 
 #. i18n: ectx: property (text), widget (KCalcButton, pbBackspace)
 #: kcalc.ui:1678
 #, kde-format
 msgid "←"
-msgstr ""
+msgstr "←"
 
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbBackspace)
 #: kcalc.ui:1681
 #, kde-format
 msgid "Backspace"
-msgstr ""
+msgstr "Backspace"
 
 #. i18n: ectx: property (toolTip), widget (KCalcButton, pbShift)
 #: kcalc.ui:1694
 #, kde-format
 msgid "Second button function"
-msgstr ""
+msgstr "Tugmaning ikkinçi funksiyasi"
 
 #. i18n: ectx: property (accessibleName), widget (KCalcButton, pbShift)
 #. i18n: ectx: property (text), widget (KCalcButton, pbShift)
 #: kcalc.ui:1697 kcalc.ui:1700
 #, kde-format
 msgid "Shift"
-msgstr ""
+msgstr "Shift"
 
 #. i18n: ectx: property (shortcut), widget (KCalcButton, pbShift)
 #: kcalc.ui:1703
 #, kde-format
 msgid "Ctrl+2"
-msgstr ""
+msgstr "Ctrl+2"
 
 #: kcalc_bitset.cpp:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Bit %1 = %2"
-msgstr ""
+msgstr "Bit %1 = %2"
 
 #: kcalc_const_button.cpp:25 kcalc_const_button.cpp:39
 #, kde-format
 msgctxt "Write display data into memory"
 msgid "Store"
-msgstr ""
+msgstr "Saqlaş"
 
 #: kcalc_const_button.cpp:25 kcalc_const_button.cpp:39
 #, kde-format
 msgid "Write display data into memory"
-msgstr "Koʻrsatilgan sonni xotiraga saqlash"
+msgstr "Displeydagi sonni xotiraga yoziş"
 
 #: kcalc_const_button.cpp:84
 #, kde-format
 msgid "Set Name"
-msgstr "Nomini koʻrsatish"
+msgstr "Nom beriş"
 
 #: kcalc_const_button.cpp:89
 #, kde-format
 msgid "Choose From List"
-msgstr "Roʻyxatdan tanlash"
+msgstr "Röyxatdan tanlaş"
 
 #: kcalc_const_button.cpp:104
 #, kde-format
 msgid "New Name for Constant"
-msgstr "Doimiyning nomi"
+msgstr "Doimiyning yangi nomi"
 
 #: kcalc_const_button.cpp:104
 #, kde-format
@@ -2230,7 +2210,7 @@ msgstr "Elektromagnetizm"
 #: kcalc_const_menu.cpp:78
 #, kde-format
 msgid "Atomic && Nuclear"
-msgstr "Atom va yadro"
+msgstr "Atom va yadro fizikasi"
 
 #: kcalc_const_menu.cpp:79
 #, kde-format
@@ -2240,121 +2220,120 @@ msgstr "Termodinamika"
 #: kcalc_const_menu.cpp:80
 #, kde-format
 msgid "Gravitation"
-msgstr "Tortish kuchi"
+msgstr "Tortişiş (Gravitatsiya)"
 
 #: kcalc_display.cpp:46
-#, fuzzy, kde-format
-#| msgid "Select Display Font"
+#, kde-format
 msgctxt "@label accessibility description of the calculation result display"
 msgid "Result Display"
-msgstr "Koʻrsatish shriftini tanlash"
+msgstr "Natija displeyi"
 
 #: kcalc_numeralsystem_view.cpp:40
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy"
-msgstr ""
+msgstr "&Nusxalaş"
 
 #: kcalc_statusbar.cpp:16 kcalc_statusbar.cpp:58
 #, kde-format
 msgctxt "Normal button functions are active"
 msgid "NORM"
-msgstr ""
+msgstr "NORM"
 
 #: kcalc_statusbar.cpp:16 kcalc_statusbar.cpp:58
 #, kde-format
 msgctxt "Second button functions are active"
 msgid "SHIFT"
-msgstr ""
+msgstr "SHIFT"
 
 #: kcalc_statusbar.cpp:17
 #, kde-format
 msgctxt "Decimal indicator in status bar"
 msgid "DEC"
-msgstr ""
+msgstr "DEC"
 
 #: kcalc_statusbar.cpp:17
 #, kde-format
 msgctxt "Binary indicator in status bar"
 msgid "BIN"
-msgstr ""
+msgstr "BIN"
 
 #: kcalc_statusbar.cpp:18
 #, kde-format
 msgctxt "Octal indicator in status bar"
 msgid "OCT"
-msgstr ""
+msgstr "OCT"
 
 #: kcalc_statusbar.cpp:18
 #, kde-format
 msgctxt "Hexadecimal indicator in status bar"
 msgid "HEX"
-msgstr ""
+msgstr "HEX"
 
 #: kcalc_statusbar.cpp:19
 #, kde-format
 msgctxt "Degree indicator in status bar"
 msgid "DEG"
-msgstr ""
+msgstr "DEG"
 
 #: kcalc_statusbar.cpp:19
 #, kde-format
 msgctxt "Radian indicator in status bar"
 msgid "RAD"
-msgstr ""
+msgstr "RAD"
 
 #: kcalc_statusbar.cpp:20
 #, kde-format
 msgctxt "Grad indicator in status bar"
 msgid "GRA"
-msgstr ""
+msgstr "GRA"
 
 #: kcalc_statusbar.cpp:21 kcalc_statusbar.cpp:103
 #, kde-format
 msgctxt "Memory indicator in status bar"
 msgid "M"
-msgstr ""
+msgstr "M"
 
 #: kcalc_statusbar.cpp:67
 #, kde-format
 msgid "BIN"
-msgstr ""
+msgstr "BIN"
 
 #: kcalc_statusbar.cpp:70
 #, kde-format
 msgid "OCT"
-msgstr ""
+msgstr "OCT"
 
 #: kcalc_statusbar.cpp:74
 #, kde-format
 msgid "DEC"
-msgstr ""
+msgstr "DEC"
 
 #: kcalc_statusbar.cpp:77
 #, kde-format
 msgid "HEX"
-msgstr ""
+msgstr "HEX"
 
 #: kcalc_statusbar.cpp:89
 #, kde-format
 msgid "DEG"
-msgstr ""
+msgstr "DEG"
 
 #: kcalc_statusbar.cpp:92
 #, kde-format
 msgid "RAD"
-msgstr ""
+msgstr "RAD"
 
 #: kcalc_statusbar.cpp:95
 #, kde-format
 msgid "GRA"
-msgstr ""
+msgstr "GRA"
 
 #. i18n: ectx: Menu (settings)
 #: kcalcui.rc:4
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Settings"
-msgstr "Umumiy moslamalar"
+msgstr "&Moslamalar"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:3
@@ -2366,19 +2345,19 @@ msgstr "Pi"
 #: scienceconstants.xml:7
 #, kde-format
 msgid "Euler Number"
-msgstr "Oyler soni"
+msgstr "Eyler soni"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:11
 #, kde-format
 msgid "Golden Ratio"
-msgstr ""
+msgstr "Oltin nisbat"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:15
 #, kde-format
 msgid "Light Speed"
-msgstr "Yorugʻlik tezligi"
+msgstr "Yoruğlik tezligi"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:19
@@ -2388,50 +2367,46 @@ msgstr "Plank doimiysi"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:23
-#, fuzzy, kde-format
-#| msgid "Gravitation"
+#, kde-format
 msgid "Gravitational Constant"
-msgstr "Tortish kuchi"
+msgstr "Gravitatsion doimiy"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:27
 #, kde-format
 msgid "Earth Acceleration"
-msgstr ""
+msgstr "Erkin tuşiş tezlanişi (Yerda)"
 
 #. i18n: tag constant attribute name
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:31 scienceconstants.xml:35
 #, kde-format
 msgid "Elementary Charge"
-msgstr "Elektron zaryadi"
+msgstr "Elementar zaryad"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:39
 #, kde-format
 msgid "Impedance of Vacuum"
-msgstr "Vakuum qarshiligi"
+msgstr "Vakuumning tölqin qarşiligi"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:43
-#, fuzzy, kde-format
-#| msgid "Configure Constants"
+#, kde-format
 msgid "Fine-Structure Constant"
-msgstr "Doimiylar moslamasi"
+msgstr "Nozik tuziliş doimiysi"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:47
-#, fuzzy, kde-format
-#| msgid "Permittivity of vacuum"
+#, kde-format
 msgid "Permeability of Vacuum"
-msgstr "Vakuum oʻtkazuvchanligi"
+msgstr "Magnit doimiysi"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:51
-#, fuzzy, kde-format
-#| msgid "Permittivity of vacuum"
+#, kde-format
 msgid "Permittivity of Vacuum"
-msgstr "Vakuum oʻtkazuvchanligi"
+msgstr "Elektr doimiysi"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:55
@@ -2443,7 +2418,7 @@ msgstr "Bolsman doimiysi"
 #: scienceconstants.xml:60
 #, kde-format
 msgid "Atomic Mass Unit"
-msgstr "Atom massasi birligi"
+msgstr "Atom massa birligi"
 
 #. i18n: tag constant attribute name
 #: scienceconstants.xml:64
@@ -2461,99 +2436,4 @@ msgstr "Stefan-Bolsman doimiysi"
 #: scienceconstants.xml:72
 #, kde-format
 msgid "Avogadro's Number"
-msgstr "Avagadro soni"
-
-#~ msgid "Switch base to hexadecimal."
-#~ msgstr "Oʻn oltili sanoq tizimini ishlatish."
-
-#~ msgid "Switch base to decimal."
-#~ msgstr "Oʻnli sanoq tizimini ishlatish."
-
-#~ msgid "&Dec"
-#~ msgstr "&10"
-
-#~ msgid "Switch base to binary."
-#~ msgstr "Ikkili sanoq tizimini ishlatish."
-
-#~ msgid "Select Display Font"
-#~ msgstr "Koʻrsatish shriftini tanlash"
-
-#, fuzzy
-#~| msgid "C3"
-#~ msgid "x3"
-#~ msgstr "K3"
-
-#, fuzzy
-#~| msgid "Sine"
-#~ msgctxt "Sine"
-#~ msgid "Sin"
-#~ msgstr "Sinus"
-
-#, fuzzy
-#~| msgid "Sine"
-#~ msgctxt "Hyperbolic sine"
-#~ msgid "Sinh"
-#~ msgstr "Sinus"
-
-#, fuzzy
-#~| msgid "Cosine"
-#~ msgctxt "Hyperbolic cosine"
-#~ msgid "Cosh"
-#~ msgstr "Kosinus"
-
-#, fuzzy
-#~| msgid "Tangent"
-#~ msgctxt "Hyperbolic tangent"
-#~ msgid "Tanh"
-#~ msgstr "Tangens"
-
-#, fuzzy
-#~| msgid "Degrees"
-#~ msgid "Deg"
-#~ msgstr "Daraja"
-
-#, fuzzy
-#~| msgid "Radians"
-#~ msgid "Rad"
-#~ msgstr "Radian"
-
-#, fuzzy
-#~| msgid "&Numbers:"
-#~ msgid "Numbers"
-#~ msgstr "&Sonlar:"
-
-#~ msgid "Inverse mode"
-#~ msgstr "Teskari usuli"
-
-#~ msgid "Science/&Engineering Buttons"
-#~ msgstr "Ilmiy/&Muhandislik hisoblash usuli"
-
-#~ msgid "&Logic Buttons"
-#~ msgstr "Sanoq ti&zimi tugmalari"
-
-#~ msgid "&Show All"
-#~ msgstr "Hamma&sini koʻrsatish"
-
-#~ msgid "&Hide All"
-#~ msgstr "Hammasini &bekitish"
-
-#~ msgid "Constant of Gravitation"
-#~ msgstr "Tortish kuchi doimiysi"
-
-#~ msgid "Base"
-#~ msgstr "Sanoq tizimi"
-
-#~ msgid "&Angle"
-#~ msgstr "&Burchak"
-
-#~ msgid "Choose the unit for the angle measure"
-#~ msgstr "Burchak oʻlchov birligini tanlash"
-
-#~ msgid "Addition"
-#~ msgstr "Qoʻshish"
-
-#~ msgid "Clear memory"
-#~ msgstr "Xotirani tozalash"
-
-#~ msgid "Pressed ESC-Button"
-#~ msgstr "YESC-tugmasi bosilgan"
+msgstr "Avogadro soni"
